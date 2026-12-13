@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>KTS Lê Đăng Đại · Tổng kết 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#16110d; --bg2:#231a13; --cream:#f4ece0; --brass:#cfa766; --brass2:#e6c48a; --muted:#ab9f8f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;display:flex;flex-direction:column;gap:40px;align-items:center;padding:40px 0;font-family:"Be Vietnam Pro",sans-serif}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--cream);
+  background:radial-gradient(900px 700px at 85% 10%, rgba(207,167,102,.12), transparent 60%),linear-gradient(170deg,var(--bg2),var(--bg) 65%)}
+.slide::after{content:"";position:absolute;inset:0;opacity:.18;mix-blend-mode:overlay;pointer-events:none;z-index:20;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.img{position:absolute;background-size:cover;background-position:center}
+.shade-b{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,17,13,.55) 0%,rgba(22,17,13,0) 22%,rgba(22,17,13,0) 42%,rgba(22,17,13,.92) 74%,#16110d 100%)}
+.topbar{position:absolute;top:54px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;z-index:10;
+  font-weight:600;font-size:22px;letter-spacing:.24em;text-transform:uppercase;color:var(--cream)}
+.topbar .num{color:var(--brass2);letter-spacing:.12em}
+.topbar .num i{font-style:normal;color:var(--muted)}
+.kicker{font-weight:600;font-size:24px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass2);display:flex;align-items:center;gap:18px}
+.kicker::before{content:"";width:56px;height:2px;background:var(--brass)}
+h1{font-family:"Playfair Display",serif;font-weight:600;line-height:1.14;padding-bottom:.12em;letter-spacing:-.005em}
+h1 em{font-style:italic;font-weight:500;color:var(--brass2)}
+.body{font-size:31px;line-height:1.5;color:var(--muted);font-weight:400}
+.body b{color:var(--cream);font-weight:600}
+.swipe{position:absolute;right:64px;bottom:52px;z-index:10;font-size:22px;letter-spacing:.24em;font-weight:600;color:var(--brass2);text-transform:uppercase}
+.sign{position:absolute;left:64px;bottom:52px;z-index:10;font-family:"Playfair Display";font-style:italic;font-size:26px;color:var(--muted)}
+.frame{position:absolute;overflow:hidden;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.frame .img{inset:0}
+.label{position:absolute;left:18px;bottom:16px;z-index:3;background:rgba(22,17,13,.78);backdrop-filter:blur(6px);
+  padding:10px 18px 10px;font-weight:600;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);border-left:3px solid var(--brass)}
+.badge{position:absolute;left:16px;top:16px;z-index:3;width:78px;height:78px;border-radius:50%;background:var(--brass);color:#16110d;
+  font-family:"Playfair Display";font-weight:700;font-size:46px;display:flex;align-items:center;justify-content:center;padding-bottom:4px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.rule{height:2px;background:linear-gradient(90deg,var(--brass),transparent);width:360px}
+</style>
+</head>
+<body>
+
+<!-- 1 · COVER -->
+<section class="slide" id="s1">
+  <div class="img" style="left:0;top:0;width:1080px;height:560px;background-image:url(photos/rustic-mezz-night.jpg);background-position:50% 55%"></div>
+  <div class="img" style="left:0;top:790px;width:1080px;height:560px;background-image:url(photos/td-garden-quanam.jpg);background-position:50% 48%"></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(180deg,rgba(22,17,13,.75),transparent)"></div>
+  <div class="label" style="left:64px;bottom:auto;top:470px">A · Rustic Âu cổ</div>
+  <div class="label" style="left:64px;bottom:150px">B · Á Đông gỗ &amp; nước</div>
+  <div style="position:absolute;left:0;right:0;top:560px;height:230px;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:0 64px;z-index:5;
+       box-shadow:0 0 80px 30px rgba(22,17,13,.9)">
+    <h1 style="font-size:84px;white-space:nowrap"><em style="color:var(--brass)">2026:</em> hai ngôi nhà,<br>hai thế giới</h1>
+  </div>
+  <div class="topbar"><span>KTS Lê Đăng Đại · Tổng kết</span><span class="num">01<i>/10</i></span></div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(0deg,rgba(22,17,13,.95),transparent)"></div>
+  <div class="sign" style="color:var(--cream);font-size:28px">Xem hết rồi chọn: bạn ở nhà nào?</div>
+  <div class="swipe">Lướt →</div>
+</section>
+
+<!-- 2 · RUSTIC HERO -->
+<section class="slide" id="s2">
+  <div class="img" style="inset:0;background-image:url(photos/rustic-mezz-night.jpg);background-position:46% 50%"></div>
+  <div class="shade-b"></div>
+  <div class="topbar"><span>Công trình 01 · Rustic</span><span class="num">02<i>/10</i></span></div>
+  <div style="position:absolute;left:64px;right:64px;bottom:140px;z-index:5">
+    <div class="kicker">Công trình 01</div>
+    <h1 style="font-size:108px;margin:22px 0 26px">Đá thô, vòm cong,<br><em>đèn vàng.</em></h1>
+    <p class="body" style="max-width:880px">Tường đá ghép, cột cổ điển, gác lửng nhìn xuống phòng khách. <b>Một căn nhà để về, không phải để khoe.</b></p>
+  </div>
+  <div class="swipe">Lướt →</div>
+</section>
+
+<!-- 3 · CHỌN SỐ MẤY -->
+<section class="slide" id="s3">
+  <div class="topbar"><span>Công trình 01 · Rustic</span><span class="num">03<i>/10</i></span></div>
+  <div style="position:absolute;left:64px;right:64px;top:150px">
+    <div class="kicker">Cùng một góc</div>
+    <h1 style="font-size:88px;margin-top:18px">Bạn chọn <em>số mấy?</em></h1>
+    <p class="body" style="margin-top:8px;font-size:29px">4 phương án sàn gỗ, gạch bông, ngày và đêm cho phòng khách thông tầng.</p>
+  </div>
+  <div class="frame" style="left:64px;top:480px;width:468px;height:330px"><div class="img" style="background-image:url(photos/rustic-mezz-warm.jpg)"></div><div class="badge">1</div></div>
+  <div class="frame" style="left:548px;top:480px;width:468px;height:330px"><div class="img" style="background-image:url(photos/rustic-mezz-night.jpg)"></div><div class="badge">2</div></div>
+  <div class="frame" style="left:64px;top:826px;width:468px;height:330px"><div class="img" style="background-image:url(photos/rustic-mezz-day.jpg)"></div><div class="badge">3</div></div>
+  <div class="frame" style="left:548px;top:826px;width:468px;height:330px"><div class="img" style="background-image:url(photos/rustic-mezz-tile.jpg)"></div><div class="badge">4</div></div>
+  <div style="position:absolute;left:64px;right:64px;top:1196px;display:flex;align-items:center;gap:20px;z-index:5">
+    <span style="font-family:'Playfair Display';font-style:italic;font-size:38px;color:var(--cream)">Comment số bạn chọn</span>
+    <span style="font-size:36px;color:var(--brass2)">↓</span>
+  </div>
+  <div class="swipe">Lướt →</div>
+</section>
+
+<!-- 4 · NGÀY / ĐÊM -->
+<section class="slide" id="s4">
+  <div class="topbar"><span>Công trình 01 · Rustic</span><span class="num">04<i>/10</i></span></div>
+  <div style="position:absolute;left:64px;right:64px;top:140px">
+    <h1 style="font-size:76px">Ban ngày sáng trong.<br><em>Ban đêm ấm áp.</em></h1>
+  </div>
+  <div class="frame" style="left:64px;top:370px;width:952px;height:430px;border-radius:6px 6px 0 0"><div class="img" style="background-image:url(photos/rustic-dining-day.jpg);background-position:50% 60%"></div><div class="label">☀ Ban ngày</div></div>
+  <div class="frame" style="left:64px;top:806px;width:952px;height:430px;border-radius:0 0 6px 6px"><div class="img" style="background-image:url(photos/rustic-dining-night.jpg);background-position:50% 60%"></div><div class="label">☾ Ban đêm</div></div>
+  <div class="sign">Cùng một góc ăn, chỉ đổi ánh sáng.</div>
+  <div class="swipe">Lướt →</div>
+</section>
+
+<!-- 5 · 4 CHI TIẾT -->
+<section class="slide" id="s5">
+  <div class="topbar"><span>Công trình 01 · Rustic</span><span class="num">05<i>/10</i></span></div>
+  <div style="position:absolute;left:64px;right:64px;top:140px">
+    <h1 style="font-size:80px">4 chi tiết làm nên<br><em>chất Rustic</em></h1>
+  </div>
+  <div class="frame" style="left:64px;top:390px;width:468px;height:390px"><div class="img" style="background-image:url(photos/rustic-double-height.jpg);background-size:430%;background-position:2% 22%"></div><div class="label">01 · Cột cổ điển</div></div>
+  <div class="frame" style="left:548px;top:390px;width:468px;height:390px"><div class="img" style="background-image:url(photos/rustic-dining-day.jpg);background-size:300%;background-position:72% 30%"></div><div class="label">02 · Tường đá ghép</div></div>
+  <div class="frame" style="left:64px;top:796px;width:468px;height:390px"><div class="img" style="background-image:url(photos/rustic-arch.jpg);background-size:200%;background-position:50% 0%"></div><div class="label">03 · Vòm cong</div></div>
+  <div class="frame" style="left:548px;top:796px;width:468px;height:390px"><div class="img" style="background-image:url(photos/rustic-bath.jpg);background-size:170%;background-position:50% 100%"></div><div class="label">04 · Gạch bông</div></div>
+  <div class="sign" style="color:var(--cream)">Lưu lại nếu bạn đang tìm ý tưởng nhà kiểu Âu.</div>
+</section>
+
+<!-- 6 · PHÒNG RIÊNG -->
+<section class="slide" id="s6">
+  <div class="topbar"><span>Công trình 01 · Rustic</span><span class="num">06<i>/10</i></span></div>
+  <div style="position:absolute;left:64px;right:64px;top:140px">
+    <h1 style="font-size:80px">Phòng riêng:<br><em>gỗ tối, đá ấm</em></h1>
+  </div>
+  <div class="frame" style="left:64px;top:390px;width:952px;height:540px"><div class="img" style="background-image:url(photos/rustic-bedroom.jpg);background-position:50% 55%"></div><div class="label">Phòng ngủ</div></div>
+  <div class="frame" style="left:64px;top:950px;width:300px;height:300px"><div class="img" style="background-image:url(photos/rustic-bath.jpg)"></div><div class="label" style="font-size:18px">Phòng tắm</div></div>
+  <p class="body" style="position:absolute;left:400px;right:64px;top:975px;font-size:29px">Đầu giường ốp đá, phòng tắm bồn rời và gạch bông. <b>Ít đồ, nhưng món nào cũng có chất.</b></p>
+  <div class="swipe">Lướt →</div>
+</section>
+
+<!-- 7 · THÚY ĐƯƠNG HERO -->
+<section class="slide" id="s7">
+  <div class="img" style="inset:0;background-image:url(photos/td-garden-quanam.jpg);background-position:52% 40%"></div>
+  <div class="shade-b"></div>
+  <div class="topbar"><span>Công trình 02 · Thúy Đương</span><span class="num">07<i>/10</i></span></div>
+  <div style="position:absolute;left:64px;right:64px;bottom:140px;z-index:5">
+    <div class="kicker">Công trình 02</div>
+    <h1 style="font-size:100px;margin:22px 0 26px">Sân vườn có<br><em>Quan Âm,</em> đá và nước</h1>
+    <p class="body" style="max-width:900px">Bức tường núi đá hắt sáng, tượng Quan Âm bên hồ nước. <b>Bước ra sân là thấy tĩnh.</b></p>
+  </div>
+  <div class="swipe">Lướt →</div>
+</section>
+
+<!-- 8 · KOI + CHÒI -->
+<section class="slide" id="s8">
+  <div class="img" style="left:0;top:0;width:1080px;height:860px;background-image:url(photos/td-koi.jpg);background-position:50% 55%"></div>
+  <div style="position:absolute;left:0;right:0;top:560px;height:300px;background:linear-gradient(180deg,transparent,var(--bg))"></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(180deg,rgba(22,17,13,.7),transparent)"></div>
+  <div class="topbar"><span>Công trình 02 · Thúy Đương</span><span class="num">08<i>/10</i></span></div>
+  <div class="frame" style="right:64px;top:700px;width:400px;height:400px;border:6px solid var(--cream);z-index:6"><div class="img" style="background-image:url(photos/td-gazebo.jpg)"></div><div class="label" style="font-size:18px">Chòi nghỉ</div></div>
+  <div style="position:absolute;left:64px;width:520px;top:880px;z-index:5">
+    <h1 style="font-size:78px">Hồ Koi,<br><em>chòi gỗ,</em><br>đèn đá</h1>
+    <p class="body" style="margin-top:20px;font-size:29px">Ngồi trong chòi nhìn cá bơi, nghe nước chảy. <b>Góc uống trà mỗi chiều.</b></p>
+  </div>
+  <div class="swipe">Lướt →</div>
+</section>
+
+<!-- 9 · NỘI THẤT GỖ -->
+<section class="slide" id="s9">
+  <div class="topbar"><span>Công trình 02 · Thúy Đương</span><span class="num">09<i>/10</i></span></div>
+  <div style="position:absolute;left:64px;right:64px;top:140px">
+    <h1 style="font-size:76px">Bên trong: <em>gỗ ấm</em><br>từ bếp đến tủ rượu</h1>
+  </div>
+  <div class="frame" style="left:64px;top:380px;width:952px;height:470px"><div class="img" style="background-image:url(photos/td-dining.jpg);background-position:50% 55%"></div><div class="label">Phòng ăn</div></div>
+  <div class="frame" style="left:64px;top:866px;width:468px;height:400px"><div class="img" style="background-image:url(photos/td-kitchen.jpg);background-position:40% 60%"></div><div class="label">Bếp đảo</div></div>
+  <div class="frame" style="left:548px;top:866px;width:468px;height:400px"><div class="img" style="background-image:url(photos/td-wine.jpg);background-position:50% 70%"></div><div class="label">Tủ rượu</div></div>
+  <div class="swipe" style="bottom:28px">Lướt →</div>
+</section>
+
+<!-- 10 · CTA -->
+<section class="slide" id="s10">
+  <div class="topbar"><span>KTS Lê Đăng Đại · Tổng kết</span><span class="num">10<i>/10</i></span></div>
+  <div style="position:absolute;left:64px;right:64px;top:140px;text-align:center">
+    <h1 style="font-size:92px">Bạn chọn ở <em>nhà nào?</em></h1>
+  </div>
+  <div class="frame" style="left:64px;top:320px;width:468px;height:560px"><div class="img" style="background-image:url(photos/rustic-dining-night.jpg);background-position:62% 50%"></div>
+    <div class="badge" style="width:110px;height:110px;font-size:66px;left:50%;top:auto;bottom:24px;transform:translateX(-50%)">A</div></div>
+  <div class="frame" style="left:548px;top:320px;width:468px;height:560px"><div class="img" style="background-image:url(photos/td-gazebo.jpg);background-position:40% 50%"></div>
+    <div class="badge" style="width:110px;height:110px;font-size:66px;left:50%;top:auto;bottom:24px;transform:translateX(-50%)">B</div></div>
+  <div style="position:absolute;left:64px;width:468px;top:896px;text-align:center;font-weight:600;letter-spacing:.18em;font-size:22px;color:var(--muted)">RUSTIC ÂU CỔ</div>
+  <div style="position:absolute;left:548px;width:468px;top:896px;text-align:center;font-weight:600;letter-spacing:.18em;font-size:22px;color:var(--muted)">Á ĐÔNG GỖ &amp; NƯỚC</div>
+  <div style="position:absolute;left:64px;right:64px;top:970px;background:var(--cream);color:#16110d;border-radius:6px;padding:40px 48px;text-align:center">
+    <div style="font-family:'Playfair Display';font-weight:700;font-size:54px;line-height:1.2">Comment <span style="color:#9a6f2e">A</span> hoặc <span style="color:#9a6f2e">B</span></div>
+    <p style="font-size:27px;line-height:1.5;margin-top:14px;color:#4a3f33">Muốn nhà mình theo một trong hai phong cách này?<br>Comment <b>“TƯ VẤN”</b>, KTS nhắn bạn ngay.</p>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:40px;text-align:center;font-family:'Playfair Display';font-style:italic;font-size:28px;color:var(--brass2)">KTS Lê Đăng Đại</div>
+</section>
+
+</body>
+</html>
